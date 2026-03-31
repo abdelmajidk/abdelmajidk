@@ -25,7 +25,11 @@ In addition to a PhD in Plant Biology, I hold an M.S. in Data Science and active
 - Python for Biologists (Jupyter-based workflows)  
 - Bioinformatics & Computational Biology  
 - Machine Learning for Life Sciences  
-- Data Science in Biology & Forensic Sciences  
+- Data Science in Biology & Forensic Sciences
+- Plant Biology/General Botany
+- General Biology
+- Scientific Communication
+- Senior Capstone Experience
 
 I lead the **Bioinformatics Research Group (BRG)**, mentoring undergraduate students on publishable research projects.
 
