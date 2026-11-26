@@ -31,7 +31,7 @@ In addition to a PhD in Plant Biology, I hold an M.S. in Data Science and active
 - Scientific Communication
 - Senior Capstone Experience
 
-I lead the **Bioinformatics & Data Science Research Group (BDSRG)**, mentoring undergraduate students on publishable research projects.
+I lead the **Bioinformatics & Data Science Research Group (BDSRG)**, mentoring undergraduate and graduate students on publishable research projects.
 
 ---
 
